@@ -10,14 +10,14 @@ string -> lex -> tokens -> syntax -> parse -> expression -> render
 
 ## Why so many stages?
 If you break up how parsing is done in your mind, these are some of the natural steps.  Lets say we want to parse the following string (the string 'text' set to bold): {{{__text__}}}
-* "__text__" is sent to wikiLingo to be processed
-* "__" is detected as a bold token, which starts the bold state
-* "text" is detected as content
-* "__" is detected as a bold token, we now have an entire syntax, we can now stop the bold state
+* {{{"__text__"}}} is sent to wikiLingo to be processed
+* {{{"__"}}} is detected as a bold token, which starts the bold state
+* {{{"text"}}} is detected as content
+* {{{"__"}}} is detected as a bold token, we now have an entire syntax, we can now stop the bold state
 * The parser sets what has been parsed to an expression of type "Bold"
-* We can now render the expression as "<strong>text</strong>"
+* We can now render the expression as {{{"<strong>text</strong>"}}}
 
-Alternately we can render the expression with different attributes depending on what we want to do with it.  For example, if we want to use a wysiwyg editor, rather than a standard text editor, so the the end user doesn't have to learn  that "__" starts bold and "__" ends it, we can use the WikiLingoWYSIWYG parser, which changes the output to the following: "<strong data-element='true' data-type='WikiLingo\Expression\Bold'>text</strong>".
+Alternately we can render the expression with different attributes depending on what we want to do with it.  For example, if we want to use a wysiwyg editor, rather than a standard text editor, so the the end user doesn't have to learn  that {{{"__"}}} starts bold and {{{"__"}}} ends it, we can use the WikiLingoWYSIWYG parser, which changes the output to the following: {{{"<strong data-element='true' data-type='WikiLingo\Expression\Bold'>text</strong>"}}}.
 Bold may be an overly simply example, because there are more difficult concepts, like lists (which are essentially just a façade for a hierarchy), or plugins, which is where the real power of wikiLingo shines.
 
 ## Wait a minute, wysiwyg?
