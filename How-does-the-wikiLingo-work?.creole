@@ -33,14 +33,17 @@ __text__"
 With just wikiLingo this becomes:
 {{{
 "<strong>text</strong>
-__text__"
+<strong>text</strong>"
 }}}
 
-With WikiLingoWYSIWYG this becomes: 
+And this is as it should be, because wikiLingo by itself is just for outputting to the end user, it alone doesn't need to distinguish bold from bold.  However when someone is editing the markup, this is needed.
+When editing, and with WikiLingoWYSIWYG this becomes: 
 {{{
 "<strong>text</strong>
 <strong data-element='true' data-type='WikiLingo\Expression\Bold'>text</strong>"
 }}}
+
+See?  The wikiLingo knows the difference between the two.  It is sort of the difference of knowing someone’s pulse (which would be like standard regex, and is seen in most parsers), and bringing someone to life.  After the document is turned into an object, the object can mutate to whatever the situation that it has been intended for.  
 WikiLingoWYSIWYG turns wikiLingo output to be used with a WYSIWYG editor (think wikiLingo to WYSIWYG)
 WikiLingoWYSIWYG is intended to be used with it's opposite, called WYSIWYGWikiLingo (think WYSIWYG to wikiLingo).  If you feed the output of WikiLingoWYSIWYG to WYSIWYGWikiLingo, the following syntax will be generated:
 {{{
@@ -48,9 +51,10 @@ WikiLingoWYSIWYG is intended to be used with it's opposite, called WYSIWYGWikiLi
 __text__"
 }}}
 
+A fully reciprocal and tight feedback loop for any given syntax!
 So wikiLingo has in-fact, 3 main parser types
-* WikiLingo, wikiLingo markup in, standard html out
-* WikiLingoWYSIWYG, wikiLingo markup in, wysiwyg and html out
-* WYSIWYGWikiLingo, wysiwyg and html in, wikiLingo markup out
+* "WikiLingo", wikiLingo markup in, standard html out
+* "WikiLingoWYSIWYG", wikiLingo markup in, wysiwyg and html out
+* "WYSIWYGWikiLingo", wysiwyg and html in, wikiLingo markup out
 
-This allows us to maintain a markup, and visually present it as well to someone so that they don't have to actually learn the markup.
+This allows us to maintain a markup, and visually present it in different formats, in the above case so that the person editing wikiLingo doesn't actually have to learn the markup.
