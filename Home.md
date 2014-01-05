@@ -23,12 +23,14 @@ To create a cross browser compatible way of programming and yet make it so simpl
 * Implement unit testing for stability (100%)
 * provide bootstrap into Drupal for wikiLingo (50%)
 * provide bootstrap into Wordpress for wikiLingo (50%)
+
 ###What is in the works:
 * A stable wysiwyg editing interface (30%)
 * Make plugins editable via their cog button (60%)
 * Provide a means of easily styling plugins (50%)
 * Object oriented dependency updating for wysiwyg in realtime (30%)
 * Implement syntax highlighter via codemirror for those that don't want wysiwyg (40%)
+
 ###What is ahead:
 * Provide bootstrap into Tiki for wikiLingo (0%)
 * Give user's the ability to collaborate in realtime (0%)
