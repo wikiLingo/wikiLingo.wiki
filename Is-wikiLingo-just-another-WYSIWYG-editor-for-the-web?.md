@@ -6,7 +6,7 @@ _"But that is what it looks like!"_ you say...
 wikiLingo is a platform, an architecture for designing and programming, sort of like a whiteboard.  But it is more.  I will get into that more in a minute, but first let me explain the wysiwyg approach used in wikiLingo.
 
 ## The WYSIWYG approach in wikiLing
-_Every modern web browser has a built in wysiwyg editor._  This editor can be used to modify locations within a webpage.  However, not all modern web browsers perform the same or act the same.  So wikiLingo uses (for the time being) **medium.js** to help the browsers act the same.  So **wikiLingo does not contain a wysiwyg editor**, instead, we unleash the power of your web browser with a small amount of javascript.
+_Every modern web browser has a built in wysiwyg editor._  This editor can be used to modify areas within a webpage.  However, not all modern web browsers perform the same or act the same.  So wikiLingo uses (for the time being) **medium.js** to help the browsers act the same.  So **wikiLingo does not contain a wysiwyg editor**, instead, we unleash the power of your web browser with a small amount of javascript.
 
 ## But why not use a standard WYSIWYG editor?
 The more the web moves forward, the more similarly these browsers are behaving.  Eventually they will not need a monolithic wysiwyg project, so why go down the path that will eventually end?  At the time of writing medium.js is not very mature, and neither is the wysiwyg component in wikiLingo, HOWEVER, the data transformation works very very well.  As more projects start to use wikiLingo, it will mature.  But it already is a robust platform for designing, styling, and programming.
