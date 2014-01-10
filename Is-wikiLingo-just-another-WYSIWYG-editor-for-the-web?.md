@@ -11,33 +11,9 @@ _Every modern web browser has a built in wysiwyg editor._  This editor can be us
 The more the web moves forward, the more similarly these browsers are behaving.  Eventually they will not need a monolithic wysiwyg project, so why go down the path that will eventually end?  At the time of writing medium.js is not very mature, and neither is the wysiwyg component in wikiLingo, HOWEVER, the data transformation works very very well.  As more projects start to use wikiLingo, it will mature.  But it already is a robust platform for designing, styling, and programming.
 
 ## How, then, is wikiLingo more than a WYSIWYG editor?
-wikiLingo has several core concepts, simple expressions, advanced expressions, and plugins:
-* Simple Expressions
-** Bold
-** Center
-** Code
-** Color
-** Headers (1-6)
-** Italic
-** Line
-** Strike
-** Html
-** Title Bar
-** Underscore
-
-* Advanced Expressions
-** Comment
-** Description List
-** FutureLink-Protocol Link
-** No Parse
-** Pre-Formatted Text
-** Table
-** Variable
-** Wiki Link
-** Wiki Link Type
-** Wiki Unlink
-** Word Link
-
+wikiLingo has several core concepts:
+* Simple Expressions (Bold, Center, Code, Color, Headers, Italic, Line, Strike, Html, Title Bar, Underscore)
+* Advanced Expressions (Comment, Description List, FutureLink-Protocol Link, No Parse, Pre-Formatted Text, Table, Variable, Wiki Link, Wiki Link Type, Wiki Unlink, Word Link)
 * Plugins (hint: this is the real power)
 
 ## You still haven't answered the question!
