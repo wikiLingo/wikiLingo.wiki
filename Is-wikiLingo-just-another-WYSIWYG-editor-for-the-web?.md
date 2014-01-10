@@ -1,5 +1,6 @@
 **No.**
-_"But that is what it looks like!"_
+
+_"But that is what it looks like!"_ you say...
 
 ## Why is it different?
 wikiLingo is a platform, an architecture for designing and programming, sort of like a whiteboard.  But it is more.  I will get into that more in a minute, but first let me explain the wysiwyg approach used in wikiLingo.
