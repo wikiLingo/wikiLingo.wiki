@@ -27,4 +27,4 @@ It isn't, the concept I'm referring in wikiLingo is that of plugins.  These plug
 
 ## What sort of power do I gain by using wikiLingo Plugins?
 Plugins can also use Parameters, either direct values or Variables: "{PLUGIN_NANE_HERE(parameter1='direct value' parameter2='{{Variable}}')} Plugin Body {PLUGIN_NAME_HERE}"
-These parameters can be used with permissions, so that the Plugin Body is only sent to those who need to see it.  Plugins can be styled with any valid css attribute using parameters.  Plugins can be used inside of other plugins, there is no nesting limit.  The "power" of wikiLingo is really up to you, what do you want to create with it? ;)
+These parameters can be used with permissions, so that the Plugin Body is only sent to those who need to see it.  Plugins can be styled with any valid css attribute using parameters.  Plugins can be used inside of other plugins (as well as any type of expression above), there is no nesting limit or content limitation.  The "power" of wikiLingo is really up to you, what do you want to create with it? ;)
