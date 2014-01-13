@@ -27,5 +27,5 @@ Many people know the power of spreadsheets, right?  You can add numbers, project
 It isn't, the concept I'm referring in wikiLingo is that of plugins.  These plugins are pretty simple, and look like this if you are viewing wikiLingo Source: "{PLUGIN_NAME_HERE()} Plugin Body {PLUGIN_NAME_HERE}".  A plugin can be very simple, event outputting something very simple, like bold text, or something more complex.
 
 ## What sort of power do I gain by using wikiLingo Plugins?
-Plugins can also use Parameters, either direct values or Variables: "{PLUGIN_NANE_HERE(parameter1='direct value' parameter2='{{Variable}}')} Plugin Body {PLUGIN_NAME_HERE}"
+Plugins can also use Parameters, either direct values or Variables: "{PLUGIN_NANE_HERE(parameter1='direct value' parameter2='%Variable%')} Plugin Body {PLUGIN_NAME_HERE}"
 These parameters can be used with permissions, so that the Plugin Body is only sent to those who need to see it.  Plugins can be styled with any valid css attribute using parameters.  Plugins can be used inside of other plugins (as well as any type of expression above), there is no nesting limit or content limitation.  The "power" of wikiLingo is really up to you, what do you want to create with it? ;)
