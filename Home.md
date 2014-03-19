@@ -1,9 +1,6 @@
->Visit us at the 2014 FOSDEM : Saturday the 1st of february 2014 - Room: AW1.120 (Start: 13:30 - End: 13:55)
->https://fosdem.org/2014/schedule/event/wikilingo/
-
 ## What is wikiLingo?
-You've seen and know how website templates work ?
-Templates are great, but many times they are just too rigid. wikiLingo is a programming interface for content...  Programming, without knowing programming ! Although it includes a wiki markup syntax and it also has a plugin system that provides dynamic content; permissions, dashboards, logins, tabs, etc. In short whatever deliverable, update-able content you want.
+You've seen and know how website templates work?
+Templates are great, but many times they are just too rigid. wikiLingo is a programming interface for content...  Programming, without knowing programming! Although it includes a wiki markup syntax and it also has a plugin system that provides dynamic content; permissions, dashboards, logins, tabs, etc. In short whatever deliverable, update-able content you want.
 
 ## Why is wikiLingo a project worth using & investing in?
 Designing and programming on the web have come a long way but have essentially grown much together in a very convoluted mess (to "develop" you have to learn html, css, javascript, jQuery, php or c#, json or xml, smarty, ruby, T-Sql or MySql... you get the picture).  Imagine an architecture where designers are free to design, and developers are free to develop.  The echo system that binds them... That is wikiLingo.
