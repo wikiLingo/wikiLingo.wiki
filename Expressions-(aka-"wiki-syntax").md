@@ -1,4 +1,4 @@
-So you want to learn the nuts and bolt behind the WYSIWYG environment?  In wikiLingo, this "wiki syntax" has a name, we call it: "expressions".  There are several different types of expressions, but one rules remains within wikiLingo, they are ALL SIMPLE.  What you do with them?  Well, that may be complex...
+So you want to learn the nuts and bolt behind the WYSIWYG environment?  In wikiLingo, this "wiki syntax" has a name, we call it: "expressions".  There are several different types of expressions.
 
 # Basic Expressions:
 Basic expressions generally do somewhat basic tasks, like: links, variables, styles, etc.
