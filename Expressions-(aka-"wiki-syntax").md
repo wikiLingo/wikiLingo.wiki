@@ -12,14 +12,14 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 `-+Text+-`
 
 ## Code with highlighting (using codemirror
-`-+lang`
-`Text`
-`+-`
+`-+lang`<br />
+`Text`<br />
+`+-`<br />
 
-`-+csharp`
-`class MyClass`
-`{`
-`}`
+`-+csharp`<br />
+`class MyClass`<br />
+`{`<br />
+`}`<br />
 `+-`
 
 ## Color
