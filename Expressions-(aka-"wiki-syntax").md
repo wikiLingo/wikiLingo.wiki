@@ -11,7 +11,7 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 ## Code
 `-+Text+-`
 
-## Code with highlighting (using codemirror
+## Code with highlighting (using CodeMirror)
 `-+lang`<br />
 `Text`<br />
 `+-`<br />
@@ -86,9 +86,9 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 `%VarName%`
 
 # Plugins
-Plugins are where the real power comes through in wikiLingo, they are a playground where javascript, css, html, and true raw programming meet.  They can be used to do simple things like style text, or complex things, like server side or client side events.
+Plugins are where the real power comes through in wikiLingo, they are a playground where JavaScript, CSS, HTML, and true raw programming meet.  They can be used to do simple things like style text, or complex things, like server side or client side events.
 ## Inline Plugin
-`{plugin parameter1="value" parameter2="value}`
+`{plugin parameter1="value" parameter2="value"}`
 
 ## Standard Plugin
 `{PLUGIN(parameter1="value" parameter2="value")}`<br />
@@ -106,4 +106,4 @@ Plugins are where the real power comes through in wikiLingo, they are a playgrou
 `{TABS}`
 
 # Html
-In wikiLingo html is a first class language that can exist right along side standard expressions.  Html such as **applet, iframe, link, scripts, & style are turned off** by default to ensure platform safety (but these can easily be turned on using events and configurations).
+In wikiLingo, HTML is a first class language that can exist right along side standard expressions.  HTML such as **applet, iframe, link, scripts, & style are turned off** by default to ensure platform safety (but these can easily be turned on using events and configurations).
