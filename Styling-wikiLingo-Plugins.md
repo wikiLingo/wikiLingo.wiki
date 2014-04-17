@@ -1,7 +1,7 @@
 wikiLingo plugins can be styled using css.  Here is an example:
 
 ## Blue text
-`{DIV(color="blue")}`<br />
+`{DIV(text-color="blue")}`<br />
 `...content here.`<br />
 `{DIV}`<br />
 
