@@ -16,6 +16,7 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 `Text`<br />
 `+-`<br />
 
+### Code with Highlighting example for csharp
 `-+csharp`<br />
 `class MyClass`<br />
 `{`<br />
