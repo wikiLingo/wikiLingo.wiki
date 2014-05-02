@@ -25,8 +25,8 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 ## Color
 `~~Color:Text~~`
 
-## Text Comment
-`~tc~Text~/tc~`
+## Comment
+`/*Text*/`
 
 ## Header 1
 `!Text`
@@ -50,7 +50,7 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 `''Text''`
 
 ## Not Parsed
-`~np~Text~/np~`
+`-~Text~-`
 
 ## Lists (Unordered)
 `*Item`<br />
@@ -67,7 +67,7 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 `##Item 2.2`
 
 ## Pre-Formatted Text
-`~pp~Text~/pp~`
+`-/Text/-`
 
 ## Strike
 `--Text--`
