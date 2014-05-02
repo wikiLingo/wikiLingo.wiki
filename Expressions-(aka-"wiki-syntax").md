@@ -29,8 +29,8 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 `/*Text*/`
 
 ## FutureLink-Protocol PastLink
-`@FLP(clipboard-data-here)`
-`Text`
+`@FLP(clipboard-data-here)`<br />
+`Text`<br />
 `@)`
 
 ## Header 1
