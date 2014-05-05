@@ -33,7 +33,8 @@ To create a cross browser compatible way of programming and yet make it so simpl
 * Implement syntax highlighter via codemirror for those that don't want wysiwyg (100%)
 
 ###What is ahead:
-* Provide bootstrap into Tiki for wikiLingo (0%)
+* Provide bootstrap into Tiki for wikiLingo (90%)
+* Integrate with Schema.org or wordnet.princeton.edu for linked data types
 * Give user's the ability to collaborate in realtime (0%)
 
 #Interesting Concept, how does it work?
