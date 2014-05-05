@@ -27,6 +27,7 @@ To create a cross browser compatible way of programming and yet make it so simpl
 
 ###What is in the works:
 * A stable wysiwyg editing interface (60%)
+** Link up expression to their toolbars (30%)
 * Make plugins editable via their cog button (60%)
 * Provide a means of easily styling plugins (50%)
 * Object oriented dependency updating for wysiwyg in realtime (30%)
