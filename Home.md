@@ -27,14 +27,16 @@ To create a cross browser compatible way of programming and yet make it so simpl
 
 ###What is in the works:
 * A stable wysiwyg editing interface (60%)
-** Link up expression to their toolbars (30%)
+** Link up expressions to their toolbars (80%)
 * Make plugins editable via their cog button (60%)
 * Provide a means of easily styling plugins (50%)
+** Architecture for styling (100%)
+** Design interface (0%)
 * Object oriented dependency updating for wysiwyg in realtime (30%)
 * Implement syntax highlighter via codemirror for those that don't want wysiwyg (100%)
 
 ###What is ahead:
-* Provide bootstrap into Tiki for wikiLingo (90%)
+* Provide bootstrap into Tiki for wikiLingo (100%)
 * Integrate with Schema.org or wordnet.princeton.edu for linked data types
 * Give user's the ability to collaborate in realtime (0%)
 
