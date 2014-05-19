@@ -26,12 +26,9 @@ To create a cross browser compatible way of programming and yet make it so simpl
 * provide bootstrap into Wordpress for wikiLingo (50%)
 
 ###What is in the works:
-* A stable wysiwyg editing interface (60%)
-** Link up expressions to their toolbars (80%)
+* A stable wysiwyg editing interface (60%) <br>- Link up expressions to their toolbars (80%)
 * Make plugins editable via their cog button (60%)
-* Provide a means of easily styling plugins (50%)
-** Architecture for styling (100%)
-** Design interface (0%)
+* Provide a means of easily styling plugins (50%)<br>- Architecture for styling (100%) <br>- Design interface (0%)
 * Object oriented dependency updating for wysiwyg in realtime (30%)
 * Implement syntax highlighter via codemirror for those that don't want wysiwyg (100%)
 
