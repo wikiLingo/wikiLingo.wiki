@@ -1,0 +1,17 @@
+Current plugins available in wikiLingo
+
+Accordions
+|-Accordion (title)
+Fullpage
+|-FullpageSection
+  |-FullpageSectionSlide
+Menu (fore-color, accent-color, background-color, background-color-highlighted)
+Outline
+Permission
+Sliders
+|-Slider (title)
+T
+Tabs
+|-Tab (title)
+Template (type)
+Toc (ordered)
