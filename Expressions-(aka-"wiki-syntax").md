@@ -12,16 +12,20 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 `-+Text+-`
 
 ## Code with highlighting (using CodeMirror)
-`-+lang`<br />
-`Text`<br />
-`+-`<br />
+```
+-+lang
+Text
++-
+```
 
 ### Code with Highlighting example for csharp
-`-+csharp`<br />
-`class MyClass`<br />
-`{`<br />
-`}`<br />
-`+-`
+```
+-+csharp
+class MyClass
+{
+}
++-
+`
 
 ## Color
 `~~Color:Text~~`
@@ -30,9 +34,11 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 `/*Text*/`
 
 ## FutureLink-Protocol PastLink
-`@FLP(clipboard-data-here)`<br />
-`Text`<br />
-`@)`
+```
+@FLP(clipboard-data-here)
+Text
+@)
+```
 
 ## Header 1
 `!Text`
@@ -59,18 +65,22 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 `-~Text~-`
 
 ## Lists (Unordered)
-`*Item`<br />
-`*Item`<br />
-`**Item at 2 indent`<br />
-`******************** Item at whatever indent I want ;)`<br />
-`**Item`
+```
+*Item
+*Item
+**Item at 2 indent
+******************** Item at whatever indent I want ;)
+**Item
+```
 
 ## Lists (Ordered)
-`#Item 1.1`<br />
-`#Item 1.2`<br />
-`##Item 2.1`<br />
-`####################Item N.1`<br />
-`##Item 2.2`
+```
+#Item 1.1
+#Item 1.2
+##Item 2.1
+####################Item N.1
+##Item 2.2
+```
 
 ## Pre-Formatted Text
 `-/Text/-`
@@ -79,8 +89,10 @@ Basic expressions generally do somewhat basic tasks, like: links, variables, sty
 `--Text--`
 
 ## Table
-`||Row 1, Column 1|Row 1, Column 2`<br />
-`Row 2, Column 1| Row 2, Column 2||`
+```
+||Row 1, Column 1|Row 1, Column 2
+Row 2, Column 1| Row 2, Column 2||
+```
 
 ## Title Bar
 `-=Text=-`
@@ -97,19 +109,23 @@ Plugins are where the real power comes through in wikiLingo, they are a playgrou
 `{plugin parameter1="value" parameter2="value"}`
 
 ## Standard Plugin
-`{PLUGIN(parameter1="value" parameter2="value")}`<br />
-`...plugin body`<br />
-`{PLUGIN}`
+```
+{PLUGIN(parameter1="value" parameter2="value")}
+  plugin body
+{PLUGIN}
+```
 
 ## Plugin Example
-`{TABS()}`<br />
-&nbsp;&nbsp;`{TAB(title="Tab 1 Title")}`<br />
-&nbsp;&nbsp;&nbsp;&nbsp;`I'm the content in tab 1 ;).`<br />
-&nbsp;&nbsp;`{TAB}`<br />
-&nbsp;&nbsp;`{TAB(title="Tab 2 Title")}`<br />
-&nbsp;&nbsp;&nbsp;&nbsp;`I'm the content in tab 2 :P.`<br />
-&nbsp;&nbsp;`{TAB}`<br />
-`{TABS}`
+```
+{TABS()}
+  {TAB(title="Tab 1 Title")}
+    I'm the content in tab 1 ;).
+  {TAB}
+  {TAB(title="Tab 2 Title")}
+    I'm the content in tab 2 :P.
+  {TAB}
+{TABS}
+```
 
 # Html
 In wikiLingo, HTML is a first class language that can exist right along side standard expressions.  HTML such as **applet, iframe, link, scripts, & style are turned off** by default to ensure platform safety (but these can easily be turned on using events and configurations).
