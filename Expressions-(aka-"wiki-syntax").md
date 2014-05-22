@@ -108,7 +108,7 @@ Plugins are where the real power comes through in wikiLingo, they are a playgrou
 Please Note: supported quotes for parameter values are
 * single quote (example: parameter='value')
 * double quote (example: parameter="value")
-* back ticks (example: parameter=`value`)
+* backticks (example: parameter=&#96;value&#96;)
 * no quotes (example: parameter=value)
 
 ## Inline Plugin
