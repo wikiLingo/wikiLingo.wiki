@@ -16,4 +16,5 @@ Wouldn't it be helpful to reuse this same syntax to do other things, for example
 {MENU}
 ```
 
+[source here](https://github.com/wikiLingo/wikiLingo/blob/master/WikiLingo/Plugin/Menu.php)
 done.  More to come.
