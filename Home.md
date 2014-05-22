@@ -31,6 +31,7 @@ To create a cross browser compatible way of programming and yet make it so simpl
 * Provide a means of easily styling plugins (50%)<br>- Architecture for styling (100%) <br>- Design interface (0%)
 * Object oriented dependency updating for wysiwyg in realtime (30%)
 * Implement syntax highlighter via codemirror for those that don't want wysiwyg (100%)
+* Compile to .net using [Phalanger](http://www.php-compiler.net/) (50%)<br>- [Progress here](https://github.com/wikiLingo/wikiLingo.net)
 
 ###What is ahead:
 * Provide bootstrap into Tiki for wikiLingo (100%)
