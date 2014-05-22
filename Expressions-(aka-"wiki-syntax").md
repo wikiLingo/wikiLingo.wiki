@@ -105,6 +105,12 @@ Row 2, Column 1| Row 2, Column 2||
 
 # Plugins
 Plugins are where the real power comes through in wikiLingo, they are a playground where JavaScript, CSS, HTML, and true raw programming meet.  They can be used to do simple things like style text, or complex things, like server side or client side events.
+Please Note: supported quotes for parameter values are
+* single quote (example: parameter='value')
+* double quote (example: parameter="value")
+* back ticks (example: parameter=`value`)
+* no quotes (example: parameter=value)
+
 ## Inline Plugin
 `{plugin parameter1="value" parameter2="value"}`
 
