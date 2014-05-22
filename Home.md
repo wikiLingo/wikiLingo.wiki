@@ -22,7 +22,9 @@ To create a cross browser compatible way of programming and yet make it so simpl
 * create a proof of concept for nesting expressions to N depth, and make then drag and dropable (100%)
 * Make sure html and wikiLingo wysiwyg html do not conflict on data transformations (100%)
 * Implement unit testing for stability (100%)
+* Provide bootstrap into Tiki for wikiLingo (100%)
 * provide bootstrap into Drupal for wikiLingo (50%)
+* provide bootstrap into MediaWiki for wikiLingo (30%)
 * provide bootstrap into Wordpress for wikiLingo (50%)
 
 ###What is in the works:
@@ -34,7 +36,6 @@ To create a cross browser compatible way of programming and yet make it so simpl
 * Compile to .net using [Phalanger](http://www.php-compiler.net/) (50%)<br>- [Progress here](https://github.com/wikiLingo/wikiLingo.net)
 
 ###What is ahead:
-* Provide bootstrap into Tiki for wikiLingo (100%)
 * Integrate with Schema.org or wordnet.princeton.edu for linked data types
 * Give user's the ability to collaborate in realtime (0%)
 
