@@ -65,8 +65,8 @@ Text
 `-~Text~-`
 
 ## Link
-`[Address]`
-`[Address|Description`
+```[Address]
+[Address|Description```
 
 ## Link (WikiLink)
 `((Wiki Page Name))`
