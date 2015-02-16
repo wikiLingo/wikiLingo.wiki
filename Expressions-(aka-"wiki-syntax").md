@@ -64,6 +64,19 @@ Text
 ## Not Parsed
 `-~Text~-`
 
+## Link
+`[Address]`
+`[Address|Description`
+
+## Link (WikiLink)
+`((Wiki Page Name))`
+
+## Link Type (WikiLink)
+`(type(Wiki Page Name))`
+
+## UnLink (Unline WikiLink)
+`))Wiki Page Name((`
+
 ## Lists (Unordered)
 ```
 *Item
